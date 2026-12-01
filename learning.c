@@ -44,7 +44,7 @@ void dequeue(Queue*Q,Element*e){//出队
         return;
     }
     *e=Q->data[Q->front];//带出出队元素
-    Q->front++;//队头指针--
+    Q->front++;//队头指针++
 }
 int main(void){
 Queue q;
